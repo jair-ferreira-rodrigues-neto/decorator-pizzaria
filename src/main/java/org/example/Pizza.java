@@ -1,4 +1,7 @@
 package org.example;
 
-public class Pizza {
+public interface Pizza {
+    String getDescricao();
+
+    double getPreco();
 }
